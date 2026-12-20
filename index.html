@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RuCare.lk — Baby Diapers, Adult Care &amp; Greeting Cards | Island-wide Delivery</title>
+<meta name="description" content="RuCare.lk — premium baby diapers, adult diapers, wipes, rash creams and care combos delivered island-wide across Sri Lanka. Cash on delivery, subscribe &amp; save 10%, same-day delivery in Colombo. Plus RuCare Greetings cards.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230d9488'/><text x='50' y='70' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>R</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<script>
+  try {
+    var savedTheme = JSON.parse(localStorage.getItem('rucare_theme_v1'));
+    if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.setAttribute('data-theme', savedTheme);
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- Announcement bar -->
+<div class="announcement">
+  <div class="container announcement-inner">
+    <span>Island-wide delivery</span>
+    <span class="ann-dot">•</span>
+    <span>Cash on Delivery available</span>
+    <span class="ann-dot">•</span>
+    <span>Free delivery on orders above Rs. 5,000</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="RuCare.lk home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      </span>
+      <span class="brand-name">RuCare<span>.lk</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="#guides">Guides</a>
+      <a href="#cards">Greeting Cards</a>
+      <button type="button" data-open="orders">My Orders</button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-search">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="headerSearch" type="search" placeholder="Search diapers, wipes..." aria-label="Search products">
+      </div>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-open="wishlist" aria-label="Open wishlist">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        <span class="badge zero" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" type="button" data-open="cart" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.2 12.2a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        <span class="badge zero" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-search">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="mobileSearch" type="search" placeholder="Search products..." aria-label="Search products">
+    </div>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#subscribe">Subscribe &amp; save 10%</a>
+    <a href="#guides">Parenting guides</a>
+    <a href="#cards">Greeting Cards</a>
+    <button type="button" data-open="orders">My Orders</button>
+    <button type="button" data-open="subs">My Subscriptions</button>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow-pill">💙 Sri Lanka's caring diaper delivery</span>
+        <h1>Baby &amp; adult care,<br><span class="grad-text">delivered on schedule.</span></h1>
+        <p class="hero-sub">Premium diapers, wipes, rash creams and care combos at your door — pay cash on delivery, or subscribe &amp; save 10% with automatic deliveries. Never run out again.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-primary btn-lg">Shop now
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#subscribe" class="btn btn-ghost btn-lg">How subscription works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>25</strong><span>Districts covered</span></div>
+          <div class="stat"><strong>12h</strong><span>Dry protection</span></div>
+          <div class="stat"><strong>Save 10%</strong><span>On subscriptions</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="hero-card">
+          <div class="hc-art"><img src="assets/products/p13.jpg" alt="Newborn Essential Combo"></div>
+          <div class="hc-info">
+            <span class="hc-tag">Combo · Save Rs. 680</span>
+            <strong>Newborn Essential Combo</strong>
+            <div class="hc-price">Rs. 2,690 <s>Rs. 3,370</s></div>
+          </div>
+        </div>
+        <div class="hero-chip chip-1"><span class="chip-ic">💵</span><div><strong>Cash on Delivery</strong><small>Pay when it arrives</small></div></div>
+        <div class="hero-chip chip-2"><span class="chip-ic">🔁</span><div><strong>Subscribe &amp; save 10%</strong><small>Auto-delivery monthly</small></div></div>
+        <div class="hero-chip chip-3"><span class="chip-ic">🛵</span><div><strong>Same-day delivery</strong><small>Colombo &amp; suburbs</small></div></div>
+        <div class="hero-disc">10%<small>off subs</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Browse by category</span>
+          <h2 class="section-title">Everything for their care</h2>
+        </div>
+        <a href="#shop" class="link-more">View all products →</a>
+      </div>
+      <div class="cat-grid" id="categoryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Promo banner -->
+  <section class="container">
+    <div class="deal-banner">
+      <div class="deal-copy">
+        <span class="deal-tag">🎉 First order offer</span>
+        <h2>Get 10% off your first order</h2>
+        <p>New to RuCare? Use code <strong>WELCOME10</strong> at checkout — or grab a <strong>trial pack of 3 diapers for just Rs. 190</strong>.</p>
+        <div class="deal-coupons">
+          <button type="button" class="coupon-chip" data-copy="WELCOME10">WELCOME10 <small>copy</small></button>
+          <button type="button" class="coupon-chip" data-copy="FREEDEL">FREEDEL <small>copy</small></button>
+          <button type="button" class="coupon-chip" data-copy="BULK15">BULK15 <small>copy</small></button>
+        </div>
+      </div>
+      <div class="deal-timer">
+        <span class="timer-label">Offer ends in</span>
+        <div class="countdown">
+          <div class="cd-box"><span id="cdH">00</span><small>Hours</small></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-box"><span id="cdM">00</span><small>Mins</small></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-box"><span id="cdS">00</span><small>Secs</small></div>
+        </div>
+        <button class="btn btn-light" type="button" data-deals>Shop the offers</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section shop" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Our products</span>
+          <h2 class="section-title">Shop diapers, care &amp; more</h2>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="shopSearch" type="search" placeholder="Search for diapers, sizes, wipes, cards..." aria-label="Search products">
+        </div>
+        <select id="sortSelect" class="sort-select" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top rated</option>
+          <option value="discount">Biggest discount</option>
+          <option value="newest">Newest arrivals</option>
+        </select>
+      </div>
+
+      <div class="pills-row">
+        <div class="pills" id="categoryPills"></div>
+        <button id="clearFilters" class="clear-btn" type="button" hidden>Clear filters</button>
+      </div>
+
+      <div class="result-row"><span id="resultCount"></span></div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-ic">🔍</div>
+        <h3>No products found</h3>
+        <p>Try a different keyword or clear the filters to see everything.</p>
+        <button class="btn btn-primary" type="button" id="emptyClear">Clear filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscription -->
+  <section class="section subscribe" id="subscribe">
+    <div class="container">
+      <div class="sub-card">
+        <div class="sub-copy">
+          <span class="eyebrow">Monthly subscription · Auto-delivery</span>
+          <h2 class="section-title">Never run out of diapers again</h2>
+          <p>Diapers are a monthly essential — so make them effortless. Subscribe to any diaper or care product, choose how often you need it, and we'll deliver it on schedule. <strong>Save 10% on every delivery</strong>, and pause or cancel anytime.</p>
+          <div class="sub-benefits">
+            <span>✓ 10% off every auto-delivery</span>
+            <span>✓ Free delivery on orders above Rs. 5,000</span>
+            <span>✓ Pay cash on delivery or online</span>
+            <span>✓ Pause, skip or cancel anytime</span>
+          </div>
+          <div class="sub-cta">
+            <a href="#shop" class="btn btn-primary">Start a subscription</a>
+            <button type="button" class="btn btn-ghost" data-open="subs">Manage my subscriptions</button>
+          </div>
+        </div>
+        <div class="sub-steps">
+          <div class="sub-step">
+            <span class="step-num">1</span>
+            <div><strong>Pick your products &amp; size</strong><small>Baby tape, pants, adult diapers, wipes and more — choose the right size for your little one or senior.</small></div>
+          </div>
+          <div class="sub-step">
+            <span class="step-num">2</span>
+            <div><strong>Choose “Subscribe &amp; save 10%”</strong><small>Select a delivery frequency: every 2 weeks, every month, or every 2 months.</small></div>
+          </div>
+          <div class="sub-step">
+            <span class="step-num">3</span>
+            <div><strong>We deliver on schedule</strong><small>Your order arrives automatically before you run out — pay cash on delivery or online each time.</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section why" id="why">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <span class="eyebrow">Why RuCare.lk</span>
+          <h2 class="section-title">Care you can count on</h2>
+        </div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-ic" style="background:linear-gradient(135deg,#14b8a6,#0ea5e9)">🚚</div>
+          <h3>Island-wide delivery</h3>
+          <p>Delivered to all 25 districts through Pronto, Domex and Prompt Express — plus same-day delivery in Colombo &amp; suburbs via PickMe Flash or Uber Connect.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ic" style="background:linear-gradient(135deg,#10b981,#0d9488)">💵</div>
+          <h3>Pay your way</h3>
+          <p>Cash on delivery, direct bank transfer or card payments — whichever is easiest for your family.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ic" style="background:linear-gradient(135deg,#f59e0b,#f97316)">🔁</div>
+          <h3>Subscribe &amp; save 10%</h3>
+          <p>Set up automatic monthly deliveries and save 10% on every order. Pause, skip or cancel whenever you need.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-ic" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">✅</div>
+          <h3>Genuine products</h3>
+          <p>Sourced directly from authorised importers and local distributors — fresh stock, sealed packs and quality you can trust.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Greeting cards -->
+  <section class="section cards-promo" id="cards">
+    <div class="container">
+      <div class="cards-banner">
+        <div class="cards-copy">
+          <span class="deal-tag">💌 RuCare Greetings</span>
+          <h2>Say it with a card</h2>
+          <p>Our second little business — handmade greeting cards for birthdays, weddings, new babies, anniversaries and more. Add a card to your next delivery and make someone's day.</p>
+          <div class="cards-cta">
+            <button type="button" class="btn btn-light" data-goto-cat="Greeting Cards">Browse greeting cards
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <span class="cards-note">From Rs. 399 · Pack of 5 from Rs. 1,190</span>
+          </div>
+        </div>
+        <div class="cards-art" aria-hidden="true">
+          <img class="card-photo cp-1" src="assets/products/p16.jpg" alt="">
+          <img class="card-photo cp-2" src="assets/products/p18.jpg" alt="">
+          <img class="card-photo cp-3" src="assets/products/p17.jpg" alt="">
+          <img class="card-photo cp-4" src="assets/products/p19.jpg" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section class="section guides" id="guides">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <span class="eyebrow">Parenting &amp; care guides</span>
+          <h2 class="section-title">Helpful tips from our care team</h2>
+        </div>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <div class="guide-ic" style="background:linear-gradient(135deg,#6366f1,#0ea5e9)">📏</div>
+          <span class="guide-tag">Baby care · 2 min read</span>
+          <h3>How to choose the right diaper size</h3>
+          <p>Go by weight, not age. If the diaper leaks, leaves red marks or feels tight around the thighs, it's time to size up.</p>
+          <ul>
+            <li><strong>Newborn:</strong> up to 5 kg</li>
+            <li><strong>S:</strong> 4–8 kg &nbsp;·&nbsp; <strong>M:</strong> 6–11 kg</li>
+            <li><strong>L:</strong> 9–14 kg &nbsp;·&nbsp; <strong>XL:</strong> 12–17 kg</li>
+            <li><strong>XXL:</strong> 15 kg and above</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <div class="guide-ic" style="background:linear-gradient(135deg,#10b981,#14b8a6)">🧴</div>
+          <span class="guide-tag">Baby care · 3 min read</span>
+          <h3>Preventing diaper rash</h3>
+          <p>Most nappy rash is caused by prolonged wetness and friction — a simple routine keeps skin happy.</p>
+          <ul>
+            <li>Change every 2–3 hours and right after a poo</li>
+            <li>Clean gently with water or fragrance-free wipes, then pat dry</li>
+            <li>Apply a thin layer of barrier rash cream</li>
+            <li>Give baby some nappy-free time every day</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <div class="guide-ic" style="background:linear-gradient(135deg,#f59e0b,#f97316)">🧓</div>
+          <span class="guide-tag">Senior care · 3 min read</span>
+          <h3>Caring for seniors at home</h3>
+          <p>Comfort and dignity matter. Choose tape-style diapers for bedridden parents and pull-ups for those who are mobile.</p>
+          <ul>
+            <li>Check and change every 4–6 hours, or sooner if needed</li>
+            <li>Use disposable underpads to protect bedding</li>
+            <li>Clean, dry and moisturise skin at every change</li>
+            <li>Keep the room ventilated and dispose of used products hygienically</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="reviews">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <span class="eyebrow">Customer love</span>
+          <h2 class="section-title">Trusted by families island-wide</h2>
+        </div>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">“I subscribe to pants for my 8-month-old — it saves me 10% every month and I never run out. Delivery is always on time, and cash on delivery is so convenient.”</p>
+          <div class="testi-user"><span class="avatar" style="background:linear-gradient(135deg,#14b8a6,#0ea5e9)">N</span><div><strong>Nadeesha Perera</strong><small>Colombo</small></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">“The Senior Care Bundle has been a blessing for my father. Ordering on WhatsApp and paying cash on delivery made it so easy for our family.”</p>
+          <div class="testi-user"><span class="avatar" style="background:linear-gradient(135deg,#f59e0b,#f97316)">K</span><div><strong>Kasun Fernando</strong><small>Gampaha</small></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★☆</div>
+          <p class="testi-text">“Ordered the Newborn Essential Combo and added a congratulations card from RuCare Greetings. Lovely quality and the trial pack helped us pick the right size.”</p>
+          <div class="testi-user"><span class="avatar" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">I</span><div><strong>Ishara Jayawardena</strong><small>Kandy</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <span class="eyebrow">Good to know</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Do you deliver island-wide?</summary>
+          <p>Yes! We deliver to all 25 districts through our courier partners Pronto, Domex and Prompt Express (2–4 working days). In Colombo and suburbs you can also choose same-day delivery via PickMe Flash or Uber Connect.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I pay cash on delivery?</summary>
+          <p>Absolutely. Cash on Delivery (COD) is available island-wide — pay the courier when your parcel arrives. You can also pay by card or direct bank transfer.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does the monthly subscription work?</summary>
+          <p>Choose “Subscribe &amp; save 10%” on any diaper or care product, pick how often you need it (every 2 weeks, monthly or every 2 months), and we'll deliver automatically on schedule. You save 10% on every delivery and can pause or cancel anytime from “My Subscriptions”.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Not sure which size to buy?</summary>
+          <p>Try our Newborn Trial Pack — 3 diapers in your chosen size for just Rs. 190 (one per customer). If a size doesn't fit, let us know within 7 days and we'll help you exchange unopened packs.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are the products genuine?</summary>
+          <p>Yes. All our diapers and care products are sourced from authorised importers and trusted local distributors, stored hygienically and shipped in sealed packs.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="container newsletter">
+    <div class="nl-card">
+      <div class="nl-copy">
+        <h2>Get 10% off your first order</h2>
+        <p>Join our list for exclusive offers, new product alerts and helpful parenting &amp; senior-care tips.</p>
+      </div>
+      <form class="nl-form" id="newsletterForm" novalidate>
+        <input id="nlEmail" type="email" placeholder="Enter your email address" aria-label="Email address" required>
+        <button class="btn btn-light" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-light">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          </span>
+          <span class="brand-name">RuCare<span>.lk</span></span>
+        </a>
+        <p>Baby diapers, adult care essentials and greeting cards — delivered to your doorstep anywhere in Sri Lanka, with cash on delivery and monthly subscriptions.</p>
+        <div class="pay-badges">
+          <span class="pay-badge">Cash on Delivery</span>
+          <span class="pay-badge">Visa</span>
+          <span class="pay-badge">Mastercard</span>
+          <span class="pay-badge">Bank Transfer</span>
+          <span class="pay-badge">PickMe Flash</span>
+          <span class="pay-badge">Uber Connect</span>
+          <span class="pay-badge">Pronto</span>
+          <span class="pay-badge">Domex</span>
+          <span class="pay-badge">Prompt Express</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#shop" data-goto-cat="Baby Diapers">Baby Diapers</a>
+        <a href="#shop" data-goto-cat="Adult Diapers">Adult Diapers</a>
+        <a href="#shop" data-goto-cat="Wipes & Care">Wipes &amp; Care</a>
+        <a href="#shop" data-goto-cat="Combo Packs">Combo Packs</a>
+        <a href="#shop" data-goto-cat="Greeting Cards">Greeting Cards</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#why">Why RuCare</a>
+        <a href="#guides">Care guides</a>
+        <a href="#reviews">Customer reviews</a>
+        <a href="#faq">FAQs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#shop" data-open="orders">Track your order</a>
+        <a href="#shop" data-open="subs">Manage subscriptions</a>
+        <a href="https://wa.me/94771234567?text=Hi%20RuCare!%20I%20need%20some%20help." target="_blank" rel="noopener">WhatsApp: +94 77 123 4567</a>
+        <a href="mailto:hello@rucare.lk">hello@rucare.lk</a>
+        <a href="tel:+94771234567">+94 77 123 4567</a>
+        <span class="footer-addr">Colombo, Sri Lanka</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> RuCare.lk · All rights reserved.</span>
+      <span>Made with care in Sri Lanka</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/94771234567?text=Hi%20RuCare!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" width="27" height="27" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+  <span class="wa-tip">Order on WhatsApp</span>
+</a>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Cart drawer -->
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Your cart <span class="count-pill" id="cartDrawerCount">0</span></h2>
+    <button class="icon-btn" type="button" data-close aria-label="Close cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="ship-progress" id="shipProgress"></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- Wishlist drawer -->
+<aside class="drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Wishlist" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Wishlist <span class="count-pill" id="wishlistDrawerCount">0</span></h2>
+    <button class="icon-btn" type="button" data-close aria-label="Close wishlist">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="wishlistItems"></div>
+  <div class="drawer-foot" id="wishlistFoot"></div>
+</aside>
+
+<!-- Product modal -->
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details" aria-hidden="true">
+  <div class="modal-card modal-card-product" id="productModalCard"></div>
+</div>
+
+<!-- Checkout modal -->
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout" aria-hidden="true">
+  <div class="modal-card modal-card-wide" id="checkoutCard"></div>
+</div>
+
+<!-- Orders modal -->
+<div class="modal" id="ordersModal" role="dialog" aria-modal="true" aria-label="My orders" aria-hidden="true">
+  <div class="modal-card modal-card-md" id="ordersCard"></div>
+</div>
+
+<!-- Subscriptions modal -->
+<div class="modal" id="subsModal" role="dialog" aria-modal="true" aria-label="My subscriptions" aria-hidden="true">
+  <div class="modal-card modal-card-md" id="subsCard"></div>
+</div>
+
+<!-- Toasts -->
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
