@@ -2026,6 +2026,8 @@ body {
 
 /* footer */
 .site-footer { position: relative; background: linear-gradient(180deg, #0b1424, #07101d); }
+.footer-admin { color: #a5b4fc; font-weight: 600; }
+.footer-admin:hover { color: #fff; text-decoration: underline; }
 .site-footer::before {
   content: "";
   position: absolute; top: 0; left: 0; right: 0; height: 4px;
